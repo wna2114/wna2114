@@ -31,12 +31,7 @@ I like owning a project end to end: designing the interface, building the backen
 </tr>
 </table>
 
----
-
-> ✏️ *Edit this list to match what you actually use. Badges are easy to add or remove at [shields.io](https://shields.io).*
-
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -55,8 +50,8 @@ I like owning a project end to end: designing the interface, building the backen
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wna2114@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_WEBSITE)
 
 <br/>
